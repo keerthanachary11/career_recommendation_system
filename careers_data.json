@@ -1,0 +1,379 @@
+{
+  "careers": [
+    {
+      "id": 1,
+      "title": "Web Developer",
+      "description": "Build and maintain websites and web applications for businesses and users.",
+      "required_skills": ["HTML", "CSS", "JavaScript", "Problem Solving", "Attention to Detail"],
+      "matching_interests": ["Building things", "Design", "Technology", "Creativity", "Internet"],
+      "work_style": ["Collaborative", "Creative", "Project-based"],
+      "specializations": ["Frontend Developer", "Backend Developer", "Full Stack Developer"],
+      "key_tools": ["React", "Node.js", "VS Code", "Git", "MongoDB"],
+      "salary_range": {
+        "entry": "$50,000 - $70,000",
+        "mid": "$70,000 - $100,000",
+        "senior": "$100,000 - $140,000"
+      },
+      "growth_potential": "High",
+      "difficulty_level": "Beginner to Intermediate",
+      "learning_roadmap": [
+        "Learn HTML & CSS basics",
+        "Master JavaScript",
+        "Pick a framework (React or Vue)",
+        "Learn backend basics (Node.js or Python)",
+        "Build 3-5 portfolio projects",
+        "Apply for internships"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Data Scientist",
+      "description": "Analyze complex data to help organizations make better decisions using statistics and machine learning.",
+      "required_skills": ["Python", "Statistics", "Machine Learning", "Data Analysis", "Critical Thinking"],
+      "matching_interests": ["Math", "Research", "Problem Solving", "Patterns", "Business Insights"],
+      "work_style": ["Analytical", "Independent", "Research-oriented"],
+      "specializations": ["ML Engineer", "Data Analyst", "AI Researcher"],
+      "key_tools": ["Python", "Pandas", "Scikit-learn", "TensorFlow", "Tableau", "Jupyter Notebook"],
+      "salary_range": {
+        "entry": "$60,000 - $85,000",
+        "mid": "$85,000 - $120,000",
+        "senior": "$120,000 - $160,000"
+      },
+      "growth_potential": "Very High",
+      "difficulty_level": "Intermediate to Advanced",
+      "learning_roadmap": [
+        "Learn Python programming",
+        "Study statistics and probability",
+        "Learn data manipulation (Pandas, NumPy)",
+        "Study machine learning algorithms",
+        "Work on Kaggle competitions",
+        "Build a data portfolio"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Cybersecurity Analyst",
+      "description": "Protect organizations from digital attacks and ensure the security of computer systems and networks.",
+      "required_skills": ["Networking", "Problem Solving", "Attention to Detail", "Linux", "Ethical Hacking"],
+      "matching_interests": ["Security", "Puzzles", "Hacking", "Investigation", "Technology"],
+      "work_style": ["Analytical", "Detail-oriented", "Vigilant"],
+      "specializations": ["Ethical Hacker", "Security Engineer", "Forensic Analyst"],
+      "key_tools": ["Kali Linux", "Wireshark", "Metasploit", "Nmap", "Burp Suite"],
+      "salary_range": {
+        "entry": "$55,000 - $75,000",
+        "mid": "$75,000 - $110,000",
+        "senior": "$110,000 - $150,000"
+      },
+      "growth_potential": "Very High",
+      "difficulty_level": "Intermediate to Advanced",
+      "learning_roadmap": [
+        "Learn networking fundamentals",
+        "Study Linux OS",
+        "Get CompTIA Security+ certification",
+        "Learn ethical hacking basics",
+        "Practice on platforms like TryHackMe or HackTheBox",
+        "Pursue CEH or OSCP certification"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Mobile App Developer",
+      "description": "Design and build applications for smartphones and tablets on iOS and Android platforms.",
+      "required_skills": ["Programming", "UI/UX Basics", "Problem Solving", "Java/Kotlin or Swift", "Creativity"],
+      "matching_interests": ["Mobile technology", "App design", "Building products", "Creativity"],
+      "work_style": ["Creative", "Project-based", "Collaborative"],
+      "specializations": ["iOS Developer", "Android Developer", "Flutter Developer"],
+      "key_tools": ["Flutter", "React Native", "Android Studio", "Xcode", "Firebase"],
+      "salary_range": {
+        "entry": "$55,000 - $75,000",
+        "mid": "$75,000 - $110,000",
+        "senior": "$110,000 - $145,000"
+      },
+      "growth_potential": "High",
+      "difficulty_level": "Intermediate",
+      "learning_roadmap": [
+        "Learn programming basics (Java or Python)",
+        "Pick a platform (Android or iOS) or cross-platform (Flutter)",
+        "Build simple apps",
+        "Learn UI/UX design principles",
+        "Publish apps on Play Store or App Store",
+        "Build a portfolio of apps"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Cloud Engineer",
+      "description": "Design, build, and manage cloud infrastructure and services for organizations.",
+      "required_skills": ["Networking", "Linux", "Programming", "DevOps", "Problem Solving"],
+      "matching_interests": ["Infrastructure", "Technology", "Automation", "Scalability"],
+      "work_style": ["Technical", "Systematic", "Collaborative"],
+      "specializations": ["AWS Engineer", "Azure Engineer", "DevOps Engineer"],
+      "key_tools": ["AWS", "Azure", "Google Cloud", "Docker", "Kubernetes", "Terraform"],
+      "salary_range": {
+        "entry": "$65,000 - $90,000",
+        "mid": "$90,000 - $130,000",
+        "senior": "$130,000 - $170,000"
+      },
+      "growth_potential": "Very High",
+      "difficulty_level": "Intermediate to Advanced",
+      "learning_roadmap": [
+        "Learn Linux and networking",
+        "Study cloud basics (AWS or Azure)",
+        "Get AWS Cloud Practitioner certification",
+        "Learn Docker and containers",
+        "Study Infrastructure as Code (Terraform)",
+        "Get AWS Solutions Architect certification"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "UI/UX Designer",
+      "description": "Design user interfaces and experiences for websites, apps, and digital products.",
+      "required_skills": ["Creativity", "Empathy", "Design Tools", "Research", "Communication"],
+      "matching_interests": ["Design", "Art", "Psychology", "User behavior", "Creativity"],
+      "work_style": ["Creative", "Collaborative", "User-focused"],
+      "specializations": ["UI Designer", "UX Researcher", "Product Designer"],
+      "key_tools": ["Figma", "Adobe XD", "Sketch", "InVision", "Canva"],
+      "salary_range": {
+        "entry": "$45,000 - $65,000",
+        "mid": "$65,000 - $95,000",
+        "senior": "$95,000 - $130,000"
+      },
+      "growth_potential": "High",
+      "difficulty_level": "Beginner to Intermediate",
+      "learning_roadmap": [
+        "Learn design principles and color theory",
+        "Master Figma or Adobe XD",
+        "Study UX research methods",
+        "Build a portfolio with 5+ case studies",
+        "Learn prototyping and wireframing",
+        "Apply for junior design roles"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Artificial Intelligence Engineer",
+      "description": "Build AI systems and intelligent applications using machine learning and deep learning techniques.",
+      "required_skills": ["Python", "Math", "Machine Learning", "Deep Learning", "Research"],
+      "matching_interests": ["AI", "Robotics", "Research", "Math", "Future technology"],
+      "work_style": ["Research-oriented", "Analytical", "Independent"],
+      "specializations": ["NLP Engineer", "Computer Vision Engineer", "Robotics Engineer"],
+      "key_tools": ["Python", "TensorFlow", "PyTorch", "Keras", "OpenCV", "Hugging Face"],
+      "salary_range": {
+        "entry": "$70,000 - $100,000",
+        "mid": "$100,000 - $140,000",
+        "senior": "$140,000 - $200,000"
+      },
+      "growth_potential": "Extremely High",
+      "difficulty_level": "Advanced",
+      "learning_roadmap": [
+        "Master Python and mathematics",
+        "Study machine learning fundamentals",
+        "Learn deep learning (neural networks)",
+        "Pick a specialization (NLP, Vision, etc.)",
+        "Work on research projects",
+        "Publish or contribute to open source AI projects"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Database Administrator",
+      "description": "Manage, optimize, and secure databases that store critical organizational data.",
+      "required_skills": ["SQL", "Problem Solving", "Attention to Detail", "Data Modeling", "Linux"],
+      "matching_interests": ["Data organization", "Systems", "Optimization", "Structure"],
+      "work_style": ["Systematic", "Detail-oriented", "Independent"],
+      "specializations": ["SQL DBA", "NoSQL DBA", "Cloud Database Admin"],
+      "key_tools": ["MySQL", "PostgreSQL", "Oracle", "MongoDB", "Redis", "AWS RDS"],
+      "salary_range": {
+        "entry": "$50,000 - $70,000",
+        "mid": "$70,000 - $100,000",
+        "senior": "$100,000 - $135,000"
+      },
+      "growth_potential": "Moderate to High",
+      "difficulty_level": "Intermediate",
+      "learning_roadmap": [
+        "Learn SQL fundamentals",
+        "Study database design and normalization",
+        "Learn a DBMS (MySQL or PostgreSQL)",
+        "Study backup and recovery techniques",
+        "Learn NoSQL databases (MongoDB)",
+        "Get Oracle or Microsoft SQL Server certification"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "DevOps Engineer",
+      "description": "Bridge the gap between development and operations by automating and streamlining software delivery.",
+      "required_skills": ["Linux", "Scripting", "CI/CD", "Automation", "Networking"],
+      "matching_interests": ["Automation", "Systems", "Efficiency", "Collaboration", "Technology"],
+      "work_style": ["Collaborative", "Systematic", "Fast-paced"],
+      "specializations": ["Site Reliability Engineer", "Platform Engineer", "Release Manager"],
+      "key_tools": ["Jenkins", "Docker", "Kubernetes", "Git", "Ansible", "Terraform"],
+      "salary_range": {
+        "entry": "$60,000 - $85,000",
+        "mid": "$85,000 - $120,000",
+        "senior": "$120,000 - $160,000"
+      },
+      "growth_potential": "Very High",
+      "difficulty_level": "Intermediate to Advanced",
+      "learning_roadmap": [
+        "Learn Linux and shell scripting",
+        "Study version control (Git)",
+        "Learn CI/CD pipelines (Jenkins/GitHub Actions)",
+        "Master Docker and Kubernetes",
+        "Study cloud platforms (AWS/Azure)",
+        "Get DevOps or Kubernetes certification"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Game Developer",
+      "description": "Design and build video games for PC, consoles, and mobile platforms.",
+      "required_skills": ["Programming", "Creativity", "Math", "Problem Solving", "3D Modeling Basics"],
+      "matching_interests": ["Gaming", "Creativity", "Storytelling", "Animation", "Technology"],
+      "work_style": ["Creative", "Collaborative", "Project-based"],
+      "specializations": ["Unity Developer", "Unreal Developer", "Game Designer"],
+      "key_tools": ["Unity", "Unreal Engine", "C#", "C++", "Blender", "Photoshop"],
+      "salary_range": {
+        "entry": "$45,000 - $65,000",
+        "mid": "$65,000 - $95,000",
+        "senior": "$95,000 - $130,000"
+      },
+      "growth_potential": "Moderate to High",
+      "difficulty_level": "Intermediate",
+      "learning_roadmap": [
+        "Learn C# or C++ programming",
+        "Pick a game engine (Unity or Unreal)",
+        "Build simple 2D games first",
+        "Study game physics and math",
+        "Learn 3D modeling basics",
+        "Publish games on itch.io or Steam"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Blockchain Developer",
+      "description": "Build decentralized applications and smart contracts on blockchain platforms.",
+      "required_skills": ["Programming", "Cryptography Basics", "Problem Solving", "Solidity", "Web3"],
+      "matching_interests": ["Cryptocurrency", "Decentralization", "Finance", "Innovation", "Technology"],
+      "work_style": ["Independent", "Innovative", "Technical"],
+      "specializations": ["Smart Contract Developer", "DApp Developer", "Crypto Protocol Engineer"],
+      "key_tools": ["Solidity", "Ethereum", "Web3.js", "Hardhat", "MetaMask", "IPFS"],
+      "salary_range": {
+        "entry": "$65,000 - $90,000",
+        "mid": "$90,000 - $130,000",
+        "senior": "$130,000 - $180,000"
+      },
+      "growth_potential": "High (Emerging)",
+      "difficulty_level": "Advanced",
+      "learning_roadmap": [
+        "Learn JavaScript and Python basics",
+        "Understand blockchain and crypto concepts",
+        "Learn Solidity programming",
+        "Build smart contracts on Ethereum",
+        "Study DeFi and Web3 concepts",
+        "Build and deploy DApps"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "IT Project Manager",
+      "description": "Plan, execute, and oversee technology projects ensuring they are delivered on time and within budget.",
+      "required_skills": ["Communication", "Leadership", "Organization", "Problem Solving", "Technical Knowledge"],
+      "matching_interests": ["Leadership", "Planning", "Teamwork", "Business", "Technology"],
+      "work_style": ["Collaborative", "Leadership", "Organized"],
+      "specializations": ["Scrum Master", "Agile PM", "Technical Program Manager"],
+      "key_tools": ["Jira", "Trello", "MS Project", "Slack", "Confluence", "Asana"],
+      "salary_range": {
+        "entry": "$55,000 - $75,000",
+        "mid": "$75,000 - $110,000",
+        "senior": "$110,000 - $150,000"
+      },
+      "growth_potential": "High",
+      "difficulty_level": "Intermediate",
+      "learning_roadmap": [
+        "Learn project management fundamentals",
+        "Get PMP or CAPM certification",
+        "Study Agile and Scrum methodologies",
+        "Learn project management tools (Jira, Trello)",
+        "Gain experience managing small projects",
+        "Get Scrum Master certification"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Network Engineer",
+      "description": "Design, implement, and manage computer networks for organizations.",
+      "required_skills": ["Networking", "Problem Solving", "Linux", "Hardware Knowledge", "Attention to Detail"],
+      "matching_interests": ["Infrastructure", "Systems", "Connectivity", "Hardware", "Technology"],
+      "work_style": ["Technical", "Systematic", "Independent"],
+      "specializations": ["Network Architect", "Network Security Engineer", "Wireless Engineer"],
+      "key_tools": ["Cisco", "Wireshark", "Packet Tracer", "Linux", "Python for networking"],
+      "salary_range": {
+        "entry": "$50,000 - $70,000",
+        "mid": "$70,000 - $100,000",
+        "senior": "$100,000 - $140,000"
+      },
+      "growth_potential": "Moderate to High",
+      "difficulty_level": "Intermediate",
+      "learning_roadmap": [
+        "Learn networking fundamentals (OSI model, TCP/IP)",
+        "Study routing and switching",
+        "Get CCNA certification",
+        "Learn network security basics",
+        "Practice with Cisco Packet Tracer",
+        "Pursue CCNP certification"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Machine Learning Engineer",
+      "description": "Build and deploy machine learning models and systems that power intelligent applications.",
+      "required_skills": ["Python", "ML Algorithms", "Math", "Software Engineering", "Data Engineering"],
+      "matching_interests": ["AI", "Data", "Automation", "Research", "Problem Solving"],
+      "work_style": ["Analytical", "Technical", "Research-oriented"],
+      "specializations": ["MLOps Engineer", "NLP Engineer", "Recommendation Systems Engineer"],
+      "key_tools": ["Python", "TensorFlow", "PyTorch", "MLflow", "Docker", "Spark"],
+      "salary_range": {
+        "entry": "$70,000 - $95,000",
+        "mid": "$95,000 - $135,000",
+        "senior": "$135,000 - $185,000"
+      },
+      "growth_potential": "Extremely High",
+      "difficulty_level": "Advanced",
+      "learning_roadmap": [
+        "Master Python and mathematics",
+        "Learn ML algorithms and theory",
+        "Study data preprocessing and feature engineering",
+        "Learn model deployment (Flask, FastAPI)",
+        "Study MLOps practices",
+        "Build end-to-end ML projects"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Technical Writer",
+      "description": "Create clear and concise documentation, manuals, and guides for technical products and software.",
+      "required_skills": ["Writing", "Communication", "Technical Understanding", "Research", "Attention to Detail"],
+      "matching_interests": ["Writing", "Technology", "Teaching", "Communication", "Research"],
+      "work_style": ["Independent", "Detail-oriented", "Creative"],
+      "specializations": ["API Documentation Writer", "Developer Advocate", "Knowledge Base Manager"],
+      "key_tools": ["Markdown", "Confluence", "Git", "Notion", "MadCap Flare", "Swagger"],
+      "salary_range": {
+        "entry": "$40,000 - $60,000",
+        "mid": "$60,000 - $90,000",
+        "senior": "$90,000 - $120,000"
+      },
+      "growth_potential": "Moderate",
+      "difficulty_level": "Beginner to Intermediate",
+      "learning_roadmap": [
+        "Strengthen writing and grammar skills",
+        "Learn Markdown and documentation tools",
+        "Study a technical domain (web, APIs, etc.)",
+        "Build a portfolio of sample docs",
+        "Learn version control (Git)",
+        "Apply for junior technical writer roles"
+      ]
+    }
+  ]
+}
